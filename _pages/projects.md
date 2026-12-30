@@ -1,11 +1,17 @@
 ---
-title: "Other Projects"
+title: "Projects"
 permalink: /projects/
 ---
+## Terrain to STL
+_October 2026-present_
+<figure>
+<img src="/assets/images/terrain-to-stl-icon.png" alt="" style="height: 150px; object-fit: contain">
+</figure>
+I created the [Terrain to STL plugin](https://plugins.qgis.org/plugins/terrain_to_stl/) for QGIS. This plugin enables a user to take a DEM raster image plus a vector polygon mask (or bounding rectangle) and create a 3D-printable topographic map of the geography as an STL file.
 
 ## Shape Viewer
 _November 2024-present_
-<figure class="half">
+<figure class="half"> 
   <a href="/assets/images/furrow.png" title="Visualization of the surface z=1-x^2-y^2-2.5exp(-(x^2/4 + y^2)), colored by shape index with asymptotic curves drawn.">
   <img src="/assets/images/furrow.png" alt=""></a>
   <a href="/assets/images/monkeysaddle.png" title="Visualization of the surface z=x^3-3xy^2 colored by Gaussian curvature, with lines of principal curvature drawn and colored by family.">

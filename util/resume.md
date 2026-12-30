@@ -25,6 +25,7 @@ Specialization: Internet of Things + Medical Image Synthesis
 #### University of Wisconsin–Madison — Madison, WI
 - AAI-CTR Group, Principal Investigator: Nicholas Burris
 - Employed anatomical shape analysis and computational geometry to facilitate improved diagnosis and treatment of aortic disease.
+- Introduced the first shape-based quantification of a widely-known aortic abnormality.
 
 ### COMP 116 Instructor – Aug 2025-Dec 2025
 #### University of North Carolina at Chapel Hill — Chapel Hill, NC

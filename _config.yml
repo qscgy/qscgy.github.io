@@ -57,8 +57,8 @@ plugins:
 author:
   name   : "Sam Ehrenstein"
   avatar : "/assets/images/86B0712A-1C90-41A6-86BA-1EA8C4F54A60_1_201_a.jpeg"
-  bio    : "Postdoc in aortic imaging at the University of Wisconsin–Madison. Interested in applications of computer vision and computational geometry, particularly in medicine."
-  location: "Carrboro, NC"
+  bio    : "Postdoc in medical imaging at the University of Wisconsin–Madison. Interested in computational geometry and shape analysis."
+  location: "Madison, WI"
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"

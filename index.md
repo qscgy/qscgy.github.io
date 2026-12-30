@@ -2,6 +2,8 @@
 layout: home
 author_profile: true
 ---
+Greetings! My name is Samuel (Sam) Ehrenstein. 
+
 I am currently a postodctoral researcher in the <a href="https://advanced.aorticimaging.radiology.wisc.edu/">Advanced Aortic Imaging for Clinical and Translational Research</a> group of the Department of Radiology at the University of Wisconin–Madison. My research is focused on applying shape analysis and computational geometry to the treatment of aortic disease.
 
 I earned my Ph.D. in computer science in April 2026 from the University of North Carolina at Chapel Hill, advised by Prof. Stephen Pizer (<a href="http://midag.cs.unc.edu">lab website</a>). I earned my M.S. in computer science in 2023, also from UNC. Previously, I graduated in 2021 from Case Western Reserve University with a B.A. in physics and computer science, and before that from the Montgomery Blair High School Magnet in 2017.
@@ -9,6 +11,27 @@ I earned my Ph.D. in computer science in April 2026 from the University of North
 Away from academics, you can find me hiking in the forest somewhere, tinkering with my 3D printer, or in the kitchen cooking up a pot of chili.
 
 ## Research, Publications, and Patents
+<div class="paper-fig-description">
+<img src="/assets/images/warped_fold_on_target.png"/>
+<div class="paper-description">
+<b>Virtual Tagging: Software-based Navigation to Marked Locations in Colonoscopy</b><br/>
+<b>Samuel Ehrenstein</b><br/>
+<b>MICCAI Doctoral Symposium 2026.</b><br/>
+<p><i>I use geometry to implement the first reliable system for navigation in colonoscopy using only geometric features.</i></p>
+</div>
+</div>
+
+<div class="paper-fig-description">
+<img src="/assets/images/method-comparison-clinical.png"/>
+<div class="paper-description">
+<b>Medial Skeletons for Haustral Fold Detection in Colonoscopy</b><br/>
+<b>Samuel Ehrenstein</b>, Sarah McGill, Julian Rosenman, Stephen Pizer<br/>
+<b>Workshop on Shape in Medical Imaging at MICCAI 2026.</b><br/>
+<i>We present two of the first methods, both medial-shape-based, for detecting individual haustral folds from colonoscopic video: CurvFold, which uses surface curvature derived from monocular depth estimation, and DeepFold, which uses state-of-the-art object detection to directly identify haustral folds. We demonstrate that CurvFold and DeepFold are able to detect haustral folds in video frames with mean chamfer distances to the ground truth of 29 and 9 pixels respectively.</i>
+</div>
+</div>
+
+
 <div class="paper-fig-description">
 <img src="/assets/images/teaser_figure.png"/>
 <div class="paper-description">
